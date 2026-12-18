@@ -20,8 +20,8 @@ docker compose up -d
 - phpMyAdmin: http://localhost:8081/
 
 ## Acesso à administração
-- Utilizador: [UTILIZADOR DO WORDPRESS]
-- Password: [PASSWORD EXCLUSIVA DESTA INSTALAÇÃO]
+- Utilizador: Joao Dimitry
+- Password: (o!LyADp@fQZhV2UEV
 
 ## Dados incluídos
 - db/backup.sql: exportação da base de dados.
